@@ -5,6 +5,12 @@
 <p align="center"><strong>A curated index of Kalyan's AI and application projects.</strong></p>
 **Live link:** [https://kalyan-ai-portfolio.netlify.app/](https://kalyan-ai-portfolio.netlify.app/)
 
+## Live preview
+
+![Live screenshot of Kalyan AI Portfolio](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyan-ai-portfolio.netlify.app/)
+
 ## Project map
 
 ```mermaid
